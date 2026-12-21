@@ -1,0 +1,19 @@
+name: "Integration problem"
+description: "Diagnose a client, registration or tool call."
+title: "[integration] "
+body:
+  - type: markdown
+    attributes:
+      value: "Use synthetic examples. Remove secrets and private paths. Report vulnerabilities through SECURITY.md."
+  - type: textarea
+    id: context
+    attributes:
+      label: "Which client, version and transport?"
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: "Which stage failed? Include sanitized diagnostics."
+    validations:
+      required: true

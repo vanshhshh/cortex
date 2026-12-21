@@ -1,0 +1,19 @@
+name: "Feature proposal"
+description: "Describe a concrete developer need."
+title: "[feature] "
+body:
+  - type: markdown
+    attributes:
+      value: "Use synthetic examples. Remove secrets and private paths. Report vulnerabilities through SECURITY.md."
+  - type: textarea
+    id: context
+    attributes:
+      label: "What task is difficult today?"
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: "Proposed behavior and alternatives"
+    validations:
+      required: true

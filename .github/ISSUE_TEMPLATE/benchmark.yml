@@ -1,0 +1,19 @@
+name: "Benchmark reproduction"
+description: "Report a replay or a discrepancy."
+title: "[benchmark] "
+body:
+  - type: markdown
+    attributes:
+      value: "Use synthetic examples. Remove secrets and private paths. Report vulnerabilities through SECURITY.md."
+  - type: textarea
+    id: context
+    attributes:
+      label: "Commit, environment, inputs and seeds"
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: "Commands, expected and actual results, failures and measurement scope"
+    validations:
+      required: true

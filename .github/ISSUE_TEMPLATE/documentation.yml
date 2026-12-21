@@ -1,0 +1,19 @@
+name: "Documentation improvement"
+description: "Fix an unclear step or broken reference."
+title: "[documentation] "
+body:
+  - type: markdown
+    attributes:
+      value: "Use synthetic examples. Remove secrets and private paths. Report vulnerabilities through SECURITY.md."
+  - type: textarea
+    id: context
+    attributes:
+      label: "Which page and section?"
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: "Proposed correction or tested example"
+    validations:
+      required: true
