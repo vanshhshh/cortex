@@ -77,7 +77,7 @@ def hero(light=False,motion=False,social=False):
     out+=rect(640,-y,640,h,"url(#dots)")+rect(580,-150,820,720,"url(#halo)")
     for i in range(8):
         yy=96+i*32
-        d=f"M{635+(i%3)*34} {yy}h{70+12*(i%3)}l75 {35 if i<4 else -35}H935"
+        d=f"M{684+(i%3)*34} {yy}h{70+12*(i%3)}l75 {35 if i<4 else -35}H935"
         out+=line(d,grid,1.6)
         if i%2:
             out+=line(d,a,2,'class="pulse" stroke-dasharray="14 406" stroke-dashoffset="-76"')
@@ -103,16 +103,20 @@ def hero(light=False,motion=False,social=False):
     out+=text(64,298,"Context. Computation. Continuity. Correctness.",25,m)
     out+=line("M65 345h34",a,3)+text(114,351,"GEN I   /   RESEARCH PREVIEW",17,a,600,True,2)
     out+="</g>"
-    title="CORTEX Â· Persistent intelligence infrastructure. Context. Computation. Continuity. Correctness."
+    title="CORTEX · Persistent intelligence infrastructure. Context. Computation. Continuity. Correctness."
     name="social" if social else "banner-light" if light else "banner" if motion else "banner-static"
     save("cortex-"+name,1280,h,title,out)
 
 
 if __name__=="__main__":
     for file,label,width in [("version","v0.2.0",70),("python","Python 3.11+",116),
-                             ("preview","Research preview",154),("mcp","MCP / stdio",108),("ci","CI status ",105)]:
+                             ("preview","Research preview",154),("mcp","MCP / stdio",108),("ci","CI status",88)]:
         save(file,width,26,label,rect(0,0,width,26,"#152b45",6)+node(10,13,3,sky)+text(19,18,label,13,ice,600))
     logos()
+    mobile = rect(0,0,660,235,ink,18)+mark(28,24,96)+word(151,39,1.06)
+    mobile += text(32,164,"Persistent intelligence infrastructure.",30,ice,600)
+    mobile += text(32,206,"Context. Computation. Continuity. Correctness.",25,sky)
+    save("cortex-banner-mobile",660,235,"Cortex research preview",mobile)
     hero()
     hero(motion=True)
     hero(light=True)

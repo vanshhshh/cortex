@@ -1,0 +1,19 @@
+name: "Research hypothesis"
+description: "Propose a falsifiable question or share a negative finding."
+title: "[research] "
+body:
+  - type: markdown
+    attributes:
+      value: "Use synthetic examples. Remove secrets and private paths. Report vulnerabilities through SECURITY.md."
+  - type: textarea
+    id: context
+    attributes:
+      label: "Hypothesis and strongest control"
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: "What evidence could disprove it? Include costs and failure cases."
+    validations:
+      required: true

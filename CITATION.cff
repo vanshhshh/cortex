@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite Cortex and identify the commit and workload used."
+type: software
+title: Cortex
+version: "0.2.0"
+authors:
+  - family-names: "vanshhshh"
+    website: "https://github.com/vanshhshh"
+repository-code: "https://github.com/vanshhshh/cortex"
+abstract: "A local Python workspace runtime for revisioned declaration evidence, dependency-bound notes and scoped verification over MCP or Python."
