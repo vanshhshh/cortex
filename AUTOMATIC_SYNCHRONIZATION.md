@@ -1,0 +1,7 @@
+﻿# Freshness
+
+Cortex uses lazy checks on each Runtime or MCP request. No watcher or periodic idle scan. Each call walks the permitted tree twice and checks HEAD before and after. The manifest includes identity, size, mtime and ctime. Full sync, context, verification, changes and memory operations hash all included files. Stats, dependencies and search can reuse unchanged metadata and are explicitly labeled metadata only. Use verify for an authoritative supported check. No zero-scan claim.
+
+Only edited Python files are parsed. Removing a file retracts its support rows. A rename is removal plus addition. The current supports table is indexed on module name and rebuilt per edited path. Counts retain alternatives, and the forbidden lookup runs even when the module was previously missing. Historical lookups reconstruct the latest non-deleted record per path at the cutoff. Unchanged revisions do not advance the clock. Source revisions are distinct from legacy M8 sessions.
+
+A loose Git reference or detached HEAD is supplemental. Packed refs and worktree indirection may yield null. Branch switching, checkout and reset still affect the disk manifest. Concurrent visible edits or invalid source abort the transaction. Retry after saving a coherent tree. No filesystem-level snapshot guarantee for changes after observation or malicious timestamp reuse. A moved root fails the stored identity check. See UNIVERSAL_SECURITY_MODEL.md for exclusions.

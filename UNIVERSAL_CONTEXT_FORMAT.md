@@ -1,0 +1,5 @@
+﻿# Evidence packets
+
+The SDK returns Python dictionaries. MCP returns a JSON object plus a compact UTF-8 JSON text rendering. Item packets carry revision, latest, optional Git identity, freshness, scan counters, items, truncated and bytes. bytes counts the compact object including that field. It excludes protocol frames, tool definitions and chat formatting. The default is 4096 bytes with an accepted range of 512 to 16384. When the next complete item does not fit, truncation is explicit. Increase budget, narrow path, identify a note by ID or inspect a cited source file. Missing items in truncated output cannot prove absence.
+
+A declaration includes path, line, name, kind and SHA-256. Approved notes include provenance, dependencies and status. No source bodies are returned. Context matching uses case-insensitive substrings of task words. Paths are workspace-relative. Whole-file ignore, syntax and static-analysis limitations apply. Verification counts include every matching support even if evidence is truncated. No shared tokenizer assumption.

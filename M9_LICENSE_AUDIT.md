@@ -1,0 +1,9 @@
+﻿# License and dependency inventory
+
+The project source and 0.2.0 wheel contain no project license grant or license file. No project license has been chosen on the owner's behalf. Public visibility does not supply an open-source license. Obtain an owner decision and confirm provenance before advertising reuse rights or publishing a distribution. See the [Python packaging guidance](https://packaging.python.org/en/latest/guides/licensing-examples-and-user-scenarios/).
+
+The sole mandatory runtime distribution is [pathspec 0.12.1](https://pypi.org/project/pathspec/0.12.1/), whose [upstream license](https://github.com/cpburnz/python-pathspec/blob/v0.12.1/LICENSE) is MPL 2.0. Its wheel contains its own LICENSE and declares no further mandatory dependency. The SHA-256 of the separate dependency wheel matched PyPI metadata, a0d503e138a4c123b27490a4f7beda6a01c6f288df0e4a8b79c7eb0dc7b4cc08. It is neither vendored nor redistributed in the source snapshot. PyPI reported no advisory entries on that release at lookup. This is not a comprehensive vulnerability assessment.
+
+Build configuration requires setuptools >=65. Validation used Python 3.13.1, setuptools 80.10.2 and pip 26.0.1. SQLite is supplied by the interpreter. External editors, Ollama, model weights, benchmark mirrors and the test-only MCP SDK are not runtime distribution dependencies. The generated compiler comes from selected project functions using extract_m8.py. The package inventory contains only eleven Python files and five distribution metadata files. The public source selection excludes historical raw logs, private settings, third-party source fixtures and weights.
+
+The [PyPI project lookup](https://pypi.org/pypi/cortex-dsr-local/json) returned HTTP 404 at audit time. This does not reserve the name, establish trademark clearance or guarantee that registration is permitted. No registry publishing was attempted.

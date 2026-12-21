@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cortex-dsr-local"
+version = "0.2.0"
+description = "Local differential Python declaration index and evidence CLI"
+requires-python = ">=3.11"
+dependencies = ["pathspec==0.12.1"]
+readme = "UNIVERSAL_INSTALLATION_GUIDE.md"
+
+[project.scripts]
+cortex = "cortex.cli:main"
+cortex-mcp = "cortex.cli:mcp_main"
+
+[tool.setuptools]
+packages = ["cortex"]

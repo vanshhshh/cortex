@@ -1,0 +1,7 @@
+﻿# Local workspace records
+
+A single SQLite file binds the resolved root and interpreter policy. Its universe row carries a generated workspace identity. Notes store a caller label, scope, timestamp, source revision, provenance, type, access label and path-to-digest map. A missing dependency is recorded as null, so later creation invalidates it. File digests can revalidate on exact restoration. Undeclared dependencies are invisible. Use source verification separately.
+
+Notes remain attributed. Decision, convention, preference, limitation, requirement, observation, suggestion, hypothesis, temporary, fictional, task, completed, test, regression, correction, retraction and unknown are supported. Use replaces in the same scope to supersede a record. Conflicting same-scope assertions of one kind are flagged conservatively. A dependency mismatch marks a note stale. Test and observation notes require dependencies and are never accepted as executable proofs. Current source contradictions are exposed through verify.
+
+History uses source revisions. Two notes at one revision are ordered in storage but cannot be separated by revision alone. Export is owner-local. Forget deletes the selected note from the application table including historical reads. It may affect correction chains and does not erase SQLite pages or exports. No automatic time expiry except five-minute grants. Retire private data explicitly.
