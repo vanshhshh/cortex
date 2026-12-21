@@ -1,0 +1,13 @@
+$ python -m pip install --force-reinstall --no-deps .
+Successfully installed cortex-dsr-local-0.2.0
+$ python -I examples/workspace.py
+01  Workspace initialized
+    Indexed files 2
+02  encode at api.py:3
+    JSON without pickle verified
+03  Decision saved against api.py
+    Changed api.py to import pickle
+04  Current rule contradicted
+    Remaining JSON supports 1
+05  Decision stale
+    Original rule verified
